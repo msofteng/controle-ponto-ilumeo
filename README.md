@@ -91,3 +91,6 @@ docker-compose up -d
 <p align="center">
   <img height=30 src="https://ilumeo.com.br/wp-content/uploads/2023/05/Frame.png"/>
 </p>
+
+<img width="589" height="534" alt="image" src="https://github.com/user-attachments/assets/661af9e3-f2db-4675-9502-cac3c39c44e2" />
+
